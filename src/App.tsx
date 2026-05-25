@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Cat, Heart, Plus, Trash2, Check } from 'lucide-react';
-import AkshitaPic from './images/akshita2.jpg'
+import YuvikaPic from './images/yuvika.jpeg'
 
 interface Todo {
   id: number;
@@ -36,13 +36,13 @@ function App() {
         <div className="bg-white rounded-t-2xl p-6 shadow-lg">
           <div className="flex items-center justify-center mb-4">
             <img 
-              src={AkshitaPic}
-              alt="Akshita's profile" 
+              src={YuvikaPic}
+              alt="Yuvika's profile" 
               className="w-24 h-24 rounded-full object-cover border-4 border-pink-300"
             />
           </div>
           <h1 className="text-3xl font-bold text-center text-pink-600 mb-2">
-            Akshita's Todo List
+            Yuvika's Todo List
             <Heart className="inline-block ml-2 text-pink-500 fill-pink-500" size={24} />
           </h1>
           <div className="flex items-center gap-2 bg-pink-50 rounded-lg p-3 mt-4">
@@ -108,7 +108,7 @@ function App() {
 
         {/* Footer */}
         <div className="text-center mt-6 text-pink-400 text-sm">
-          Made with <Heart className="inline-block mx-1 fill-pink-400" size={14} /> for Akshita
+          Made with <Heart className="inline-block mx-1 fill-pink-400" size={14} /> for Yuviiii
         </div>
       </div>
     </div>
